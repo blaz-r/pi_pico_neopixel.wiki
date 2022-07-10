@@ -76,7 +76,7 @@ strip.set_pixel_line(0, 42, rgb)
 
 ## set_pixel(pixel_num, rgb_w, how_bright=None)
 **Parameter** pixel_num:
-Index of pixel to be set.
+Index of pixel to be set or slice object representing multiple leds.
 
 **Parameter** rgb_w:
 Tuple of form (r, g, b) or (r, g, b, w) representing color to be used.
@@ -87,6 +87,7 @@ Brightness of current interval.
 If _how_bright_ is None, use global brightness value.
 
 * Set pixel on index pixel_num to color rgb_w.
+If pixel_num is slice object the operation is applied to all pixels implied by the slice
 
 _Example_:
 ```
@@ -206,7 +207,7 @@ strip.fill((0, 50, 0))
 
 ## clear()
 
-* Clear the entire strip, ie. set every led color to 0.
+* Clear the entire strip, i.e. set every led color to 0.
 
 
 _Example_:
