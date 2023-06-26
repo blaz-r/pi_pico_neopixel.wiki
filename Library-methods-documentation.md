@@ -2,6 +2,8 @@ All following examples use variable **strip** which is a Neopixel class object. 
 
 In order for changes to have an effect, you need to call `strip.show()` after any change. For more details see description of _show_ below. 
 
+---
+
 ## brightness(brightness=None)
 **Parameter** brightness: 
 [default: None]
@@ -16,7 +18,7 @@ _Example_:
 strip.brightness(42)
 ```
 
-
+---
 
 
 ## set_pixel_line_gradient(pixel1, pixel2, left_rgb_w, right_rgb_w, how_bright=None)
@@ -47,10 +49,10 @@ rgbw2 = (50, 0, 0, 250)
 strip.set_pixel_line_gradient(0, 42, rgbw1, rgbw2)
 ```
 
+---
 
 
-
-## set_pixel_line(pixel1, pixel2, rgb_w, how_bright = None)
+## set_pixel_line(pixel1, pixel2, rgb_w, how_bright=None)
 **Parameter** pixel1:
 Index of starting pixel (inclusive).
 
@@ -73,6 +75,7 @@ rgb = (0, 0, 50)
 strip.set_pixel_line(0, 42, rgb)
 ```
 
+---
 
 ## set_pixel(pixel_num, rgb_w, how_bright=None)
 **Parameter** pixel_num:
@@ -94,6 +97,21 @@ _Example_:
 strip.set_pixel(42, (0, 0, 92))
 ```
 
+---
+
+## get_pixel(pixel_num):
+**Parameter** pixel_num: Index of pixel of which colors will be returned
+
+* return tuple of form (r, g, b) or (r, g, b, w) representing color of pixel on index <pixel_num>
+
+_Example_:
+```
+color = strip.get_pixel(0)
+color[0] = 42
+strip.fill(color)
+```
+
+---
 
 ##  __setitem__(idx, rgb_w)
 **Parameter** idx:
@@ -112,7 +130,7 @@ strip[21:29:2] = (0,0,255) # <- sets 21,23,25,27 to blue
 strip[1::2] = (0,0,0)      # <- sets all odd pixels to 'off'
 ```
 
-
+---
 
 
 ## colorHSV(hue, sat, val)
@@ -137,7 +155,7 @@ color = strip.colorHSV(32000, 255, 200)
 strip.fill(color)
 ```
 
-
+---
 
 
 ## rotate_left(num_of_pixels=None)
@@ -153,7 +171,7 @@ _Example_:
 strip.rotate_left(1) # [1, 2, 3] becomes [2, 3, 1]
 ```
 
-
+---
 
 
 ## rotate_right(num_of_pixels=None)
@@ -169,7 +187,7 @@ _Example_:
 strip.rotate_right(1) # [1, 2, 3] becomes [3, 1, 2]
 ```
 
-
+---
 
 
 ## show()
@@ -183,7 +201,7 @@ strip.set_pixel(0, (0, 50, 0))
 strip.show()
 ```
 
-
+---
 
 
 ## fill(self, rgb_w, how_bright=None)
@@ -202,7 +220,7 @@ _Example_:
 strip.fill((0, 50, 0))
 ```
 
-
+---
 
 
 ## clear()
