@@ -15,6 +15,8 @@ In next window, make sure you name the file as **neopixel.py** then click **OK**
 
 ### At this point the library should be successfully uploaded to your Pi Pico device.
 
+> Mind that if you save the library inside folder named /lib, it won't work due to clash with official micropython Neopixel implementation. That is why I recommend uploading in exactly the same way as above, or using other directory than lib.
+
 # Using the library
 
 To start using the library, you first need to import it with following line of code:
@@ -38,3 +40,6 @@ Following are arguments and their meaning in same order as the class accepts the
 * pin: pin on which data line to led-strip is connected
 * mode: [default: "RGB"] mode and order of bits representing the color value. This can be any order of RGB or RGBW (neopixels are usually GRB)
 * delay: [default: 0.0001] delay used for latching of leds when sending data
+
+---
+Check [documentation](https://github.com/blaz-r/pi_pico_neopixel/wiki/Library-methods-documentation) for description of library functions.
