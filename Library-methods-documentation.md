@@ -113,7 +113,7 @@ strip.fill(color)
 
 ---
 
-##  __setitem__(idx, rgb_w)
+##  \_\_setitem\_\_(idx, rgb_w)
 **Parameter** idx:
 Index can either be indexing number or slice (see examples).
 
