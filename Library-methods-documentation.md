@@ -118,16 +118,17 @@ strip.fill(color)
 Index can either be indexing number or slice (see examples).
 
 **Parameter** rgb_w:
-Tuple of form (r, g, b) or (r, g, b, w) representing color to be used.
+Tuple (or list of tuples) of form (r, g, b) or (r, g, b, w) representing color to be used.
 
 * Set pixel or pixels represented by idx to color rgb_w.
 
 _Examples_:
 ```
-strip[10] = (0,255,0)      # <- sets #10 to green
-strip[15:21] = (255,0,0)   # <- sets 16,17 .. 20 to red
-strip[21:29:2] = (0,0,255) # <- sets 21,23,25,27 to blue
-strip[1::2] = (0,0,0)      # <- sets all odd pixels to 'off'
+strip[10] = (0,255,0)             # <- sets #10 to green
+strip[15:21] = (255,0,0)          # <- sets 16,17 .. 20 to red
+strip[21:29:2] = (0,0,255)        # <- sets 21,23,25,27 to blue
+strip[1::2] = (0,0,0)             # <- sets all odd pixels to 'off'
+strip[40:42] = [(0,5,0), (0,5,0)] # <- replaces all pixels with those from the array (make sure the lengths match!)
 ```
 
 ---
